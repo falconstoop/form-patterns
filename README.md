@@ -2,6 +2,7 @@
 
 A single authentication form. Built in plain JavaScript. Then rebuilt. Then rebuilt again — each time with a new layer of understanding.
 
+
 ---
 
 ## The Idea
@@ -10,7 +11,7 @@ Instead of building many forms, I built one — and refused to move on until I u
 
 ---
 
-## Single-View Form ✅
+## V1: Single-View Form ✅
 
 Switching between login and signup inside a single route — without changing the URL. Built with a hash-based SPA router.
 
@@ -21,10 +22,10 @@ Switching between login and signup inside a single route — without changing th
 
 **Concepts along the way:** State, circular dependency, shadowing, closure.
 
-→ [Full Case Study](https://falcon-stoop.netlify.app/#/projects/form)
+→ [Full Case Study: Single-view Form](https://falcon-stoop.netlify.app/#/projects/form)
 
 
---
+---
 
 ## V2: Multi-Step Form ✅
 
@@ -32,10 +33,10 @@ A signup form spread across multiple steps — centralized navigation, prop dril
 
 **Concepts along the way:** Centralized vs. decentralized navigation, named exports (Context API pattern), dependency injection, controlled circular dependency, callback wrapper, review step.
 
-→ [Full Case Study](https://falcon-stoop.netlify.app/#/projects/multi-steps-form)
+→ [Full Case Study: Multi-steps Form](https://falcon-stoop.netlify.app/#/projects/multi-steps-form)
+
 
 ---
-
 
 ## Want the Full Story?
 
@@ -52,8 +53,7 @@ Every bug, every decision, every lesson — explained step by step on my portfol
 | Version | Explores |
 |---------|----------|
 | V1: Single-View | State, callbacks, architecture 
-| V2: Multi-Step | Step management, validation 
-
+| V2: Multi-Step | Step management 
 
 ---
 
